@@ -1,1 +1,1 @@
-Welcome to the ConApps wiki!
+Why ConApps wiki!
